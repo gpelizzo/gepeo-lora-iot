@@ -1,0 +1,6 @@
+r
+h
+loadfile build/wio-e5-lora.hex
+r
+g
+exit

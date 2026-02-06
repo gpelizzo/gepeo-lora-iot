@@ -1,0 +1,7 @@
+{
+    "id": 2,
+    "name": "DEVICE_NAME_HERE",
+    "rf_device_address": 2,
+    "rf_master_address": 8,
+    "rf_tx_power_dbm": 14
+}

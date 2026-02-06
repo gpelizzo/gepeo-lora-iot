@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Lora_Node_Wio_E5")(type "KiCad")(uri "${KIPRJMOD}/../libs/Lora_Node_Wio_E5.pretty")(options "")(descr ""))
+)

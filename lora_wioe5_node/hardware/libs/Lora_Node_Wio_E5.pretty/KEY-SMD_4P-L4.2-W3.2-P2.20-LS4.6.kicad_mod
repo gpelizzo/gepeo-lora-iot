@@ -1,0 +1,347 @@
+(footprint "KEY-SMD_4P-L4.2-W3.2-P2.20-LS4.6"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -2.355433 0)
+		(layer "F.SilkS")
+		(uuid "5a8f94cd-9e24-45d8-8e90-f0533bef2fa7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "BOOTSEL"
+		(at 0 2.377 0)
+		(layer "F.Fab")
+		(uuid "db4dc617-8213-478b-b68e-7642612937c8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://atta.szlcsc.com/upload/public/pdf/source/20171113/C139797_15105612676371115729.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e16ae26b-48df-49c4-8729-91c33c95e7cd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Circuit:SPST Actuator Style:Oval button Mounting Style:Brick nogging Switch Length:4.2mm Switch Width:3.2mm Switch Height:2.5mm Contact Current:50mA Voltage Rating (DC):16V With Lamp:- Mechanical Life:-"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "05e77da9-61c3-4dad-881f-c69adc4ede24")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer Part" "SKRPACE010"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "45320b36-2840-41c6-98d7-2be1e2c675e3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Manufacturer" "ALPSALPINE(阿尔卑斯阿尔派)"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9c18bf22-d839-4dea-b436-d462c9b7d5c1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Supplier Part" "C139797"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "44c723b6-d4eb-468b-bb3f-266c692bc444")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Supplier" "LCSC"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d6831b96-6bde-4b46-aa16-670cf6ad52cf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "LCSC Part Name" "4.2*3.2*2.5mm 立贴 轻触开关"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7fe49c9b-896b-4b07-9e04-2dd97a06e769")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_line
+		(start -2.2 -0.544)
+		(end -2.2 0.544)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "fd428156-dc18-4e59-9763-6eddb4bb7ca6")
+	)
+	(fp_line
+		(start -1.381 1.55)
+		(end 1.381 1.55)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5db935e8-a591-4ccf-8a34-a86dd3388295")
+	)
+	(fp_line
+		(start -0.508 -1.016)
+		(end 0.508 -1.016)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "3ee0ef9a-89d0-4c2d-8fdb-a1519a88af16")
+	)
+	(fp_line
+		(start -0.508 1.016)
+		(end 0.508 1.016)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1205716b-0ade-461c-88da-c5126c01c201")
+	)
+	(fp_line
+		(start 1.3665 -1.524)
+		(end -1.3665 -1.524)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f8e8bd52-7d08-4d82-b79c-4318a0487398")
+	)
+	(fp_line
+		(start 2.2 -0.544)
+		(end 2.2 0.544)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "6e8602be-1367-4a20-9cef-07b207128e45")
+	)
+	(fp_arc
+		(start -0.508 1.016)
+		(mid -1.524 0)
+		(end -0.508 -1.016)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "cf7698a6-51aa-4a11-8972-0ba41dafe4aa")
+	)
+	(fp_arc
+		(start 0.508 -1.016)
+		(mid 1.524 0)
+		(end 0.508 1.016)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "25abda94-f7d7-480a-a0f2-e4572ad10f61")
+	)
+	(fp_poly
+		(pts
+			(xy -2.35 -1.35) (xy -1.65 -1.35) (xy -1.65 -0.8) (xy -2.35 -0.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.1")
+		(uuid "db90eb77-6861-4754-af19-23a018a1ab5a")
+	)
+	(fp_poly
+		(pts
+			(xy -2.35 0.8) (xy -1.65 0.8) (xy -1.65 1.35) (xy -2.35 1.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.1")
+		(uuid "8db66b26-ea90-458c-bdd1-557d07601d51")
+	)
+	(fp_poly
+		(pts
+			(xy 1.651 -1.35) (xy 2.351 -1.35) (xy 2.351 -0.8) (xy 1.651 -0.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.1")
+		(uuid "377a74ad-3c7a-4fd8-bfc9-58242c7d4b0b")
+	)
+	(fp_poly
+		(pts
+			(xy 1.651 0.8) (xy 2.351 0.8) (xy 2.351 1.35) (xy 1.651 1.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.1")
+		(uuid "3312b41c-739e-4fd0-a8c7-512073396228")
+	)
+	(fp_line
+		(start -2.1 -1.6)
+		(end 2.1 -1.6)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "User.2")
+		(uuid "b43e01bd-617f-40b4-aa30-5f7a08dc40b2")
+	)
+	(fp_line
+		(start -2.1 1.6)
+		(end -2.1 -1.6)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "User.2")
+		(uuid "62d7affe-8597-45f2-8906-7c98e91ba2f9")
+	)
+	(fp_line
+		(start 2.1 -1.6)
+		(end 2.1 1.6)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "User.2")
+		(uuid "63e2cec9-291c-44e2-a389-a5c3e5136cf2")
+	)
+	(fp_line
+		(start 2.1 1.6)
+		(end -2.1 1.6)
+		(stroke
+			(width 0.051)
+			(type default)
+		)
+		(layer "User.2")
+		(uuid "9430fb6d-bc33-41ce-8e4e-9f5841a6a209")
+	)
+	(fp_poly
+		(pts
+			(xy -2.244567 -1.622961) (xy -2.277039 -1.655433) (xy -2.322961 -1.655433) (xy -2.355433 -1.622961)
+			(xy -2.355433 -1.577039) (xy -2.322961 -1.544567) (xy -2.277039 -1.544567) (xy -2.244567 -1.577039)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "User.3")
+		(uuid "b41a5964-42f3-4e5e-8818-4532a561d750")
+	)
+	(pad "1" smd rect
+		(at -2.1 -1.075)
+		(size 1.05 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "fe4ef975-b045-4a78-b98e-7ca360a2dbf2")
+	)
+	(pad "2" smd rect
+		(at 2.1 -1.075)
+		(size 1.05 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "f331595f-1322-42c2-8a0a-18ab649c4e45")
+	)
+	(pad "3" smd rect
+		(at -2.1 1.075)
+		(size 1.05 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "0696d66e-1400-4d4e-bb77-7e9fea092c87")
+	)
+	(pad "4" smd rect
+		(at 2.1 1.075)
+		(size 1.05 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "17d1c174-e770-48dd-b8a7-7cf7e76f0ab9")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/EASYEDA_MODELS/KEY-SMD_4P-L4.2-W3.2-H2.5-LS4.6-P2.2.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+	(model "D:/Perso/OneDrive/Projects/Kicad/epaper/epaper_v1.pretty/packages/SKRPACE010.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

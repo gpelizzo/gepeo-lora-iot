@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "Lora_Wifi_Bridge")(type "KiCad")(uri "${KIPRJMOD}/../libs/Lora_Wifi_Bridge.pretty")(options "")(descr ""))
+)

@@ -1,0 +1,52 @@
+# Build artifacts
+firmware/build/
+*.elf
+*.uf2
+*.bin
+*.hex
+*.map
+*.dis
+
+# KiCad
+hardware/**/*-backups/
+hardware/**/*.kicad_prl
+hardware/**/fp-info-cache
+hardware/**/_autosave-*
+hardware/**/*.lck
+hardware/**/#auto_saved_files#
+
+# IDE
+.vscode/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+*.env
+credentials.*
+tools/app_settings/settings_master.json
+tools/app_settings/settings_slave.json
+
+# Temp - to delete
+main_sources/
+
+# Claude Code
+.claude/
+firmware/_ul*
+firmware/tmpclaude-*
+
+# Dart/Flutter
+.dart_tool/
+tools/**/build/
+
+# ESP32 flash tool temp
+tools/esp32-flash/dl_temp/
+tools/esp32-flash/logs/

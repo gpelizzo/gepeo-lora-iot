@@ -1,0 +1,14 @@
+{
+    "gateway_name":"GATEWAY_NAME",
+    "id": 1,
+    "name": "DEVICE_NAME_HERE",
+    "wifi_ssid": "YOUR_WIFI_SSID_HERE",
+    "wifi_password": "YOUR_WIFI_PASSWORD_HERE",
+    "wifi_connect_timeout_s": 30,
+    "api_host": "your-server.example.com",
+    "api_port": 8081,
+    "api_username": "admin",
+    "api_password": "your_api_password_here",
+    "rf_device_address": 8,
+    "rf_tx_power_dbm": 14
+}

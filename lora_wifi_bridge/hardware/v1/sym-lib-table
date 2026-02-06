@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Lora_Wifi_Bridge")(type "KiCad")(uri "${KIPRJMOD}/../libs/Lora_Wifi_Bridge.kicad_sym")(options "")(descr ""))
+)

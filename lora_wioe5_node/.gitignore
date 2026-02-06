@@ -1,0 +1,36 @@
+# Datasheets (not versioned - too large)
+datasheets/
+
+# Build artifacts
+firmware/build/
+*.elf
+*.uf2
+*.bin
+*.hex
+*.map
+
+# KiCad
+hardware/**/*-backups/
+hardware/**/*.kicad_prl
+hardware/**/fp-info-cache
+hardware/**/_autosave-*
+hardware/**/*.lck
+
+# IDE
+.vscode/
+*.code-workspace
+firmware/.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+*.env
+credentials.*

@@ -1,0 +1,21 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,9.0.6*%
+%TF.CreationDate,2025-12-29T11:57:45+01:00*%
+%TF.ProjectId,Lora_Node_Wio_E5__v1,4c6f7261-5f4e-46f6-9465-5f57696f5f45,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Paste,Bot*%
+%TF.FilePolarity,Positive*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 9.0.6) date 2025-12-29 11:57:45*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%ADD10R,2.500000X3.500000*%
+G04 APERTURE END LIST*
+D10*
+%TO.C,BUZZER1*%
+X134400000Y-84700000D03*
+X142400000Y-84700000D03*
+%TD*%
+M02*

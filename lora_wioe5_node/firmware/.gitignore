@@ -1,0 +1,12 @@
+# Build output
+build/
+
+# Local configuration (machine-specific paths)
+Makefile.local
+
+# IDE
+.vscode/settings.json
+
+# OS files
+.DS_Store
+Thumbs.db

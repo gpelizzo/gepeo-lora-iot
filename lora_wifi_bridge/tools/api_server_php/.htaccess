@@ -1,0 +1,11 @@
+RewriteEngine On
+
+# API Routes
+RewriteRule ^api/auth/login$ api/auth/login.php [L,QSA]
+RewriteRule ^api/sensor$ api/sensor/index.php [L,QSA]
+RewriteRule ^api/records$ api/records/index.php [L,QSA]
+
+# Protect data directory
+<IfModule mod_rewrite.c>
+    RewriteRule ^data/ - [F,L]
+</IfModule>
